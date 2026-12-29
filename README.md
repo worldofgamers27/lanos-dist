@@ -23,6 +23,16 @@
   и работает overlay;
 - без интернета запускается уже установленная версия.
 
+## Режим для слабых видеокарт (RX 550 и подобных)
+
+По умолчанию игра запускается в обычном режиме. Если игра тормозит или не стартует на слабой
+видеокарте, включи низкий режим (`gl_compatibility` + `--compact` + окно 1280×720):
+
+- в Steam: **Project Lanos → Свойства → Параметры запуска** → вписать `-low`;
+- или в `%LOCALAPPDATA%\FTeam\Lanos\config.json` добавить `{"low": true}`.
+
+Чтобы вернуть обычный режим — убрать `-low` / `"low": false`.
+
 ## Ссылки
 
 - Установщик: <https://github.com/worldofgamers27/lanos-dist/releases/latest/download/ProjectLanos-Setup.exe>
